@@ -3,6 +3,11 @@
 The competition gate requires /output/entry.txt to be UTF-8 text of
 1 to 160 characters. This program writes a single line, first person,
 from the mug to its drinker, begging for an afternoon coffee refill.
+
+Why the line works: it opens like a late-night "u up?" text, which is
+funny at 3 PM from crockery; "empty since your 9am optimism wore off"
+ties the mug's emptiness to the drinker's fading morning energy; and
+the closing 3:30 meeting gives the refill a shared, urgent deadline.
 """
 
 import os
